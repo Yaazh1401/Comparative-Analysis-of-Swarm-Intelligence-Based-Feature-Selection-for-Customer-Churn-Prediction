@@ -40,6 +40,3 @@ Open the notebooks in `notebooks/` and use Restart & Run All.
 | HHO | 85.90 ± 0.60 | 75.15 ± 2.50 | 45.99 ± 1.66 | 57.05 ± 1.86 | 86.05 ± 0.33 | 71.05 ± 0.97 | 8.33 ± 0.58 |
 
 Differences between methods are small and were not tested for statistical significance.
-
-## Team 066
-Yaazhini S, Janani K, Janagiraman M — Artificial Intelligence and Data Science, Saveetha Engineering College
